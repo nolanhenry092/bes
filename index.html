@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Премиальный курс по вайбкодингу для тех, кто хочет быстро собирать продукты и чувствовать уверенность в разработке" />
+    <title>Вайбкодинг — премиальный курс для создания продуктов</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="bg-glow bg-glow--one"></div>
+    <div class="bg-glow bg-glow--two"></div>
+
+    <div id="request-modal" class="modal" aria-hidden="true">
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal__close" type="button" aria-label="Закрыть" data-close-modal>×</button>
+        <p class="eyebrow">Заявка на курс</p>
+        <h3 id="modal-title">Оставьте заявку — и я пришлю детали по курсу</h3>
+        <form class="request-form">
+          <label>
+            <span>Имя</span>
+            <input type="text" name="name" placeholder="Ваше имя" required />
+          </label>
+          <label>
+            <span>Телефон или Telegram</span>
+            <input type="text" name="contact" placeholder="@nickname или +7..." required />
+          </label>
+          <label>
+            <span>Коротко о цели</span>
+            <textarea name="goal" rows="4" placeholder="Что хотите сделать после курса?"></textarea>
+          </label>
+          <button class="btn btn--primary btn--block" type="submit">Отправить заявку</button>
+        </form>
+      </div>
+    </div>
+
+    <main class="page-shell">
+      <section class="hero">
+        <div class="hero__content">
+          <p class="eyebrow">Премиальный курс · 2026</p>
+          <h1>Собирай сильные продукты в режиме вайб-кодинга.</h1>
+          <p class="lead">Ты научишься быстро превращать идеи в работающие интерфейсы и не застревать в бесконечном поиске «идеального» решения.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#buy" data-action="hero-cta">Забронировать место</a>
+            <a class="btn btn--ghost" href="#program">Посмотреть программу</a>
+          </div>
+          <div class="hero__stats">
+            <div>
+              <strong>7 модулей</strong>
+              <span>от идеи до запуска</span>
+            </div>
+            <div>
+              <strong>6 недель</strong>
+              <span>практики и фидбэка</span>
+            </div>
+            <div>
+              <strong>24/7</strong>
+              <span>поддержка в закрытом чате</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero__card">
+          <p class="card__label">Пакет «Поток»</p>
+          <h2 data-price>29 000 ₽</h2>
+          <ul class="card__list">
+            <li>10 уроков с понятной структурой</li>
+            <li>Сборка 3 проектов под ключ</li>
+            <li>Чек-листы и готовые шаблоны</li>
+            <li>Доступ к материалам 6 месяцев</li>
+          </ul>
+          <a id="buy" class="btn btn--primary btn--block" href="#" data-action="request-open">Оставить заявку</a>
+        </aside>
+      </section>
+
+      <section id="benefits" class="section section--intro">
+        <div class="section__heading">
+          <p class="eyebrow">Почему это стоит того</p>
+          <h3>Курс не про «просто посмотреть видео». Это про уверенный старт в продуктах и коде.</h3>
+        </div>
+        <div class="benefits-grid">
+          <article>
+            <h4>Структура без лишнего</h4>
+            <p>Каждый модуль ведёт к конкретному результату: идея, набросок, код, улучшение.</p>
+          </article>
+          <article>
+            <h4>Практика сразу</h4>
+            <p>Ты не просто смотришь — строишь маленькие проекты и моментально видишь прогресс.</p>
+          </article>
+          <article>
+            <h4>Поддержка и фидбэк</h4>
+            <p>Есть место, где можно спросить, что застряло, и быстро получить ответ без ощущения одиночества.</p>
+          </article>
+          <article>
+            <h4>Премиальный подход</h4>
+            <p>Все материалы подаются легко и по-настоящему, как будто ты работаешь с опытным наставником.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="program" class="section">
+        <div class="section__heading">
+          <p class="eyebrow">Программа</p>
+          <h3>Что ты пройдёшь за 6 недель</h3>
+        </div>
+        <div class="program-grid">
+          <article class="program-card">
+            <span>01</span>
+            <h4>Позиционирование</h4>
+            <p>Как сформулировать идею так, чтобы она звучала ясно и убедительно.</p>
+          </article>
+          <article class="program-card">
+            <span>02</span>
+            <h4>Быстрый UI</h4>
+            <p>Создаём интерфейсы, которые выглядят современно и работают без лишних сложностей.</p>
+          </article>
+          <article class="program-card">
+            <span>03</span>
+            <h4>Логика продукта</h4>
+            <p>Учимся думать в сценариях: что делает пользователь, как он движется и зачем.</p>
+          </article>
+          <article class="program-card">
+            <span>04</span>
+            <h4>Первые проекты</h4>
+            <p>Собираешь лендинг, мини-сервис и простое MVP с понятной архитектурой.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--split">
+        <div class="panel panel--large">
+          <p class="eyebrow">Как проходит обучение</p>
+          <h3>Контент, практика и поддержка — в одном потоке.</h3>
+          <div class="steps">
+            <div>
+              <strong>1.</strong>
+              <p>Смотри короткие уроки и разбирай ключевые идеи без перегруза.</p>
+            </div>
+            <div>
+              <strong>2.</strong>
+              <p>Применяй знания сразу в мини-проектах и получай обратную связь.</p>
+            </div>
+            <div>
+              <strong>3.</strong>
+              <p>Запускаешь результат и выходишь с ощущением, что ты действительно двигаешься вперёд.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel panel--compact">
+          <p class="eyebrow">Результат</p>
+          <h3>К концу ты уже сможешь собрать рабочий лендинг или MVP.</h3>
+          <p>И не просто «по инструкции», а с пониманием, почему ты делаешь именно так.</p>
+          <a class="btn btn--ghost" href="#buy" data-action="details">Получить детали</a>
+        </div>
+      </section>
+
+      <section class="section section--quote">
+        <p class="eyebrow">Ожидания</p>
+        <blockquote>«Этот курс дал мне ощущение, что я наконец-то могу двигаться без страха перед пустым экраном.»</blockquote>
+        <p class="quote__author">— Анна, создала свой первый лендинг за неделю</p>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
